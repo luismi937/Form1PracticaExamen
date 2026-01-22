@@ -312,7 +312,7 @@
         private System.Windows.Forms.Button btneliminarpedido;
         private System.Windows.Forms.TextBox txtcodigopedido;
         private System.Windows.Forms.Label label9;
-    }
+    
 
         #region Windows Form Designer generated code
 
